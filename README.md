@@ -78,16 +78,8 @@ s.close()
 
 
 ## OUPUT
-server:
+<img width="1686" height="1042" alt="Screenshot 2026-12-07 090940" src="https://github.com/user-attachments/assets/52a818a6-fcc8-47df-ae34-791f4f8e101f" />
 
-
-<img width="502" height="420" alt="image" src="https://github.com/user-attachments/assets/52ad1e65-80a2-4943-b7dc-e8cdb9e94b1e" />
-
-
-client:
-
-
-<img width="541" height="430" alt="image" src="https://github.com/user-attachments/assets/e5803ba4-7c14-45be-83b4-64933f674d0a" />
 
 
 ## RESULT
